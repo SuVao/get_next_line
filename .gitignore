@@ -1,0 +1,30 @@
+# Compiled object files and libraries
+*.o
+*.a
+*.so
+
+# Executables and binaries
+gnl
+gnl_test
+
+# Build directories
+build/
+objs/
+obj/
+bin/
+
+# Test artifacts
+test.txt
+test1.txt
+infile
+outfile
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
